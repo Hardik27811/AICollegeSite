@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>University Homepage</title>
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Inter', sans-serif; }
+  </style>
+</head>
+<body class="bg-white text-slate-800">
+
+  <!-- Skip to Content -->
+  <a href="#hero" class="absolute left-2 top-2 bg-white text-indigo-600 px-4 py-2 rounded shadow focus:translate-y-0 transform -translate-y-16 focus:translate-y-0 transition">
+    Skip to main content
+  </a>
+
+  <!-- NAVIGATION -->
+  <nav class="bg-white shadow fixed w-full z-20" aria-label="Main Navigation">
+    <div class="max-w-7xl mx-auto px-4 flex justify-between items-center h-16">
+      <!-- Brand -->
+      <a href="#hero" id="home" class="text-xl font-bold text-indigo-600 focus:outline-none focus:ring-2 focus:ring-indigo-500 px-2 py-1 rounded">MyUniversity</a>
+      
+      <!-- Center Links (desktop) -->
+      <ul id="menu" class="hidden sm:flex space-x-6 font-medium">
+        <li><a href="#hero" class="px-3 py-2 rounded focus:outline-none focus:ring-2 focus:ring-indigo-500 hover:text-indigo-600">Home</a></li>
+        <li><a href="#about" class="px-3 py-2 rounded focus:outline-none focus:ring-2 focus:ring-indigo-500 hover:text-indigo-600">About</a></li>
+        <li><a href="#programs" class="px-3 py-2 rounded focus:outline-none focus:ring-2 focus:ring-indigo-500 hover:text-indigo-600">Programs</a></li>
+        <li><a href="#admissions" class="px-3 py-2 rounded focus:outline-none focus:ring-2 focus:ring-indigo-500 hover:text-indigo-600">Admissions</a></li>
+        <li><a href="#contact" class="px-3 py-2 rounded focus:outline-none focus:ring-2 focus:ring-indigo-500 hover:text-indigo-600">Contact</a></li>
+      </ul>
+
+      <!-- Right CTA (desktop) -->
+      <div class="hidden sm:block">
+        <a href="javascript:void(0)" id="applyBtn" class="px-4 py-2 bg-indigo-600 text-white rounded-lg shadow hover:bg-indigo-700 focus:outline-none focus:ring-2 focus:ring-indigo-500">Apply Now</a>
+      </div>
+
+      <!-- Mobile Hamburger -->
+      <button 
+        id="menu-btn" 
+        class="sm:hidden text-slate-700 focus:outline-none focus:ring-2 focus:ring-indigo-500 px-3 py-2 rounded" 
+        aria-label="Toggle menu"
+        aria-controls="mobile-menu"
+        aria-expanded="false">
+        ☰
+      </button>
+    </div>
+    <!-- Mobile Slide-down Menu -->
+    <div id="mobile-menu" class="sm:hidden hidden bg-white shadow" role="menu">
+      <ul class="flex flex-col p-4 space-y-3">
+        <li><a href="#hero" role="menuitem" class="block px-3 py-2 rounded hover:bg-slate-100 focus:outline-none focus:ring-2 focus:ring-indigo-500">Home</a></li>
+        <li><a href="#about" role="menuitem" class="block px-3 py-2 rounded hover:bg-slate-100 focus:outline-none focus:ring-2 focus:ring-indigo-500">About</a></li>
+        <li><a href="#programs" role="menuitem" class="block px-3 py-2 rounded hover:bg-slate-100 focus:outline-none focus:ring-2 focus:ring-indigo-500">Programs</a></li>
+        <li><a href="#admissions" role="menuitem" class="block px-3 py-2 rounded hover:bg-slate-100 focus:outline-none focus:ring-2 focus:ring-indigo-500">Admissions</a></li>
+        <li><a href="#contact" role="menuitem" class="block px-3 py-2 rounded hover:bg-slate-100 focus:outline-none focus:ring-2 focus:ring-indigo-500">Contact</a></li>
+        <li><a href="javascript:void(0)" id="applyBtnMobile" role="menuitem" class="block px-3 py-2 bg-indigo-600 text-white rounded-lg text-center hover:bg-indigo-700 focus:outline-none focus:ring-2 focus:ring-indigo-500">Apply Now</a></li>
+      </ul>
+    </div>
+  </nav>
+
+
+  <!-- HERO -->
+  <section id="hero" class="pt-24 md:pt-32 pb-16 bg-slate-50 min-h-[80vh] flex items-center">
+    <!-- in-page anchors -->
+    <div id="about"></div>
+    <div id="admissions"></div>
+
+    <div class="max-w-7xl mx-auto px-4 grid md:grid-cols-2 gap-12 items-center">
+      <!-- Left content -->
+      <div class="max-w-xl">
+        <h1 class="text-4xl md:text-5xl font-bold text-slate-900 leading-tight mb-6">
+          Empowering Education<br class="hidden md:block" /> for a Bright Future
+        </h1>
+        <p class="text-lg md:text-xl text-slate-600 mb-8 max-w-prose">
+          Join a community of learners, innovators, and leaders at MyUniversity. Discover programs designed to shape your future and fuel your ambitions.
+        </p>
+        <div class="flex flex-col sm:flex-row gap-4">
+          <a href="#programs" class="px-6 py-3 bg-indigo-600 text-white rounded-lg shadow hover:bg-indigo-700 focus:outline-none focus:ring-2 focus:ring-indigo-500 text-center">Explore Programs</a>
+          <a href="#admissions" class="px-6 py-3 border border-indigo-600 text-indigo-600 rounded-lg hover:bg-indigo-50 focus:outline-none focus:ring-2 focus:ring-indigo-500 text-center">Admissions Info</a>
+        </div>
+      </div>
+      <!-- Right illustration -->
+      <div class="w-full">
+        <img src="https://media.istockphoto.com/id/1461634216/photo/cheerful-group-of-graduated-students-jumping-at-college-campus-after-completion-of-degree.jpg?s=1024x1024&w=is&k=20&c=3It-qlecYvVEChjv0o0xZVjhA9JrURy2sqmv7W8h6Rk=" alt="Group of students celebrating graduation on campus" class="rounded-xl shadow-lg w-full h-auto object-cover">
+      </div>
+    </div>
+  </section>
+
+<!-- PROGRAMS -->
+<section id="programs" class="py-20 bg-white">
+  <div class="max-w-7xl mx-auto px-4">
+    <h2 class="text-3xl font-bold text-center text-slate-800 mb-12">Our Programs</h2>
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+      
+      <!-- Card -->
+      <div class="bg-slate-50 rounded-2xl shadow-md hover:shadow-xl transition p-8 text-center w-full h-[320px] flex flex-col items-center justify-center">
+        <img src="https://media.istockphoto.com/id/1363583016/photo/businessman-holding-graph.webp?s=612x612&w=is&k=20&c=RdNjzifhHQ0usB0qtQHiDb6V8deftzfaPNBFGfyLHN4=" alt="Computer Science Program" class="w-28 h-28 object-cover rounded-full mb-6 border-4 border-white shadow-md">
+        <h3 class="font-semibold text-lg text-slate-800 mb-2">Computer Science</h3>
+        <p class="text-slate-600 text-base">Learn coding, AI, and software development with hands-on projects.</p>
+      </div>
+
+      <div class="bg-slate-50 rounded-2xl shadow-md hover:shadow-xl transition p-8 text-center w-full h-[320px] flex flex-col items-center justify-center">
+        <img src="https://images.pexels.com/photos/3184465/pexels-photo-3184465.jpeg" alt="Business Administration" class="w-28 h-28 object-cover rounded-full mb-6 border-4 border-white shadow-md">
+        <h3 class="font-semibold text-lg text-slate-800 mb-2">Business Administration</h3>
+        <p class="text-slate-600 text-base">Gain management skills to excel in leadership and entrepreneurship.</p>
+      </div>
+
+      <div class="bg-slate-50 rounded-2xl shadow-md hover:shadow-xl transition p-8 text-center w-full h-[320px] flex flex-col items-center justify-center">
+        <img src="https://images.pexels.com/photos/3059748/pexels-photo-3059748.jpeg" alt="Engineering Program" class="w-28 h-28 object-cover rounded-full mb-6 border-4 border-white shadow-md">
+        <h3 class="font-semibold text-lg text-slate-800 mb-2">Engineering</h3>
+        <p class="text-slate-600 text-base">Hands-on training in mechanical, civil, and electrical engineering.</p>
+      </div>
+
+      <div class="bg-slate-50 rounded-2xl shadow-md hover:shadow-xl transition p-8 text-center w-full h-[320px] flex flex-col items-center justify-center">
+        <img src="https://images.pexels.com/photos/4226256/pexels-photo-4226256.jpeg" alt="Arts & Humanities" class="w-28 h-28 object-cover rounded-full mb-6 border-4 border-white shadow-md">
+        <h3 class="font-semibold text-lg text-slate-800 mb-2">Arts & Humanities</h3>
+        <p class="text-slate-600 text-base">Explore creativity, culture, and history with a global perspective.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CAMPUS LIFE -->
+<section id="campus" class="py-20 bg-slate-50">
+  <div class="max-w-7xl mx-auto px-4">
+    <h2 class="text-3xl font-bold text-center text-slate-800 mb-12">Campus Life</h2>
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+      
+      <!-- Card -->
+      <div class="bg-white rounded-2xl shadow-md hover:shadow-xl transition p-8 text-center w-full h-[300px] flex flex-col items-center justify-center">
+        <img src="https://images.pexels.com/photos/256541/pexels-photo-256541.jpeg" alt="Library" class="w-28 h-28 object-cover rounded-full mb-6 border-4 border-slate-100 shadow-md">
+        <h3 class="font-semibold text-lg text-slate-800 mb-2">Library</h3>
+        <p class="text-slate-600 text-base">A vast collection of books and digital resources to support research.</p>
+      </div>
+
+      <div class="bg-white rounded-2xl shadow-md hover:shadow-xl transition p-8 text-center w-full h-[300px] flex flex-col items-center justify-center">
+        <img src="https://images.pexels.com/photos/3763878/pexels-photo-3763878.jpeg" alt="Sports" class="w-28 h-28 object-cover rounded-full mb-6 border-4 border-slate-100 shadow-md">
+        <h3 class="font-semibold text-lg text-slate-800 mb-2">Sports</h3>
+        <p class="text-slate-600 text-base">World-class facilities for football, cricket, basketball, and more.</p>
+      </div>
+
+      <div class="bg-white rounded-2xl shadow-md hover:shadow-xl transition p-8 text-center w-full h-[300px] flex flex-col items-center justify-center">
+        <img src="https://media.istockphoto.com/id/2189694487/photo/modern-college-dorm-room-with-bunkbeds-and-tiled-floor.webp?s=612x612&w=is&k=20&c=5IV3zDo5ICbmZ-DvjjEWHOD20MQV3cMs7cMCv6a7dt8=" alt="Hostel" class="w-28 h-28 object-cover rounded-full mb-6 border-4 border-slate-100 shadow-md">
+        <h3 class="font-semibold text-lg text-slate-800 mb-2">Hostel</h3>
+        <p class="text-slate-600 text-base">Comfortable, secure, and well-maintained accommodation facilities.</p>
+      </div>
+
+      <div class="bg-white rounded-2xl shadow-md hover:shadow-xl transition p-8 text-center w-full h-[300px] flex flex-col items-center justify-center">
+        <img src="https://images.pexels.com/photos/264870/pexels-photo-264870.jpeg" alt="Student Clubs" class="w-28 h-28 object-cover rounded-full mb-6 border-4 border-slate-100 shadow-md">
+        <h3 class="font-semibold text-lg text-slate-800 mb-2">Student Clubs</h3>
+        <p class="text-slate-600 text-base">Join vibrant communities for arts, coding, literature, and more.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+  <!-- NEWSLETTER -->
+  <section class="bg-indigo-50 py-16">
+    <div class="max-w-4xl mx-auto px-6">
+      <h2 class="text-3xl font-extrabold text-center text-slate-800 mb-6">Stay Connected</h2>
+      <p class="text-center text-slate-600 mb-10">Subscribe to our newsletter for updates on admissions, programs, and campus life.</p>
+      
+      <form class="grid gap-6 sm:grid-cols-2">
+        
+        <!-- Email -->
+        <div class="flex items-center bg-white shadow rounded-lg px-4 py-3 focus-within:ring-2 focus-within:ring-indigo-500">
+          <input type="email" placeholder="Your Email" class="w-full outline-none text-slate-700" required>
+        </div>
+        
+        <!-- Phone -->
+        <div class="flex items-center bg-white shadow rounded-lg px-4 py-3 focus-within:ring-2 focus-within:ring-indigo-500">
+          <input type="tel" placeholder="Phone Number" class="w-full outline-none text-slate-700" required>
+        </div>
+        
+        <!-- Course Dropdown -->
+        <div class="flex items-center bg-white shadow rounded-lg px-4 py-3 sm:col-span-2 focus-within:ring-2 focus-within:ring-indigo-500">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-slate-500 mr-3" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+          </svg>
+          <select class="w-full outline-none text-slate-700">
+            <option value="">Choose Your Course</option>
+            <option>Computer Science</option>
+            <option>Business Administration</option>
+            <option>Engineering</option>
+            <option>Arts & Humanities</option>
+          </select>
+        </div>
+
+        <!-- Submit Button -->
+        <div class="sm:col-span-2 flex justify-center">
+          <button type="submit" class="px-8 py-3 bg-indigo-600 text-white rounded-lg shadow hover:bg-indigo-700 focus:outline-none focus:ring-2 focus:ring-indigo-500">Subscribe</button>
+        </div>
+      </form>
+    </div>
+  </section>
+
+
+    <!-- FOOTER -->
+<footer id="contact" class="bg-indigo-700 text-white py-12">
+  <div class="max-w-7xl mx-auto px-4 grid md:grid-cols-2 gap-8">
+    
+    <!-- Left: Contact Info -->
+    <div>
+      <h3 class="font-bold text-lg mb-3">Contact Us</h3>
+      <p class="mb-1">MyUniversity, Knowledge Avenue<br>City, State, ZIP</p>
+      <p class="mb-1">Phone: 
+        <a href="tel:+911234567890" class=" hover:text-slate-200 focus:outline-none focus:ring-2 focus:ring-white rounded">
+          +91-123-456-7890
+        </a>
+      </p>
+      <p>Email: 
+        <a href="mailto:info@myuniversity.edu" class=" hover:text-slate-200 focus:outline-none focus:ring-2 focus:ring-white rounded">
+          info@myuniversity.edu
+        </a>
+      </p>
+    </div>
+
+    <!-- Right: Social Icons -->
+    <div class="flex md:justify-end items-start space-x-6">
+      <!-- Facebook -->
+      <a href="#" aria-label="Facebook" class="focus:outline-none focus:ring-2 focus:ring-white rounded">
+        <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6 fill-current hover:text-slate-200" viewBox="0 0 24 24"><path d="M22 12c0-5.522-4.477-10-10-10S2 6.478 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.988H7.898v-2.89h2.54V9.797c0-2.507 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.242 0-1.63.772-1.63 1.562v1.875h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12Z"/></svg>
+      </a>
+      <!-- LinkedIn -->
+      <a href="#" aria-label="LinkedIn" class="focus:outline-none focus:ring-2 focus:ring-white rounded">
+        <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6 fill-current hover:text-slate-200" viewBox="0 0 24 24"><path d="M19 0h-14C2.24 0 0 2.24 0 5v14c0 2.76 2.24 5 5 5h14c2.76 0 5-2.24 5-5V5c0-2.76-2.24-5-5-5ZM8.338 18.338H5.662V9h2.676v9.338ZM7 7.662a1.55 1.55 0 1 1 0-3.1 1.55 1.55 0 0 1 0 3.1Zm11.338 10.676h-2.676v-4.664c0-1.112-.022-2.544-1.55-2.544-1.552 0-1.79 1.214-1.79 2.464v4.744H9.646V9h2.568v1.274h.036c.358-.678 1.23-1.39 2.53-1.39 2.706 0 3.206 1.782 3.206 4.096v5.358Z"/></svg>
+      </a>
+      <!-- Twitter -->
+      <a href="#" aria-label="Twitter" class="focus:outline-none focus:ring-2 focus:ring-white rounded">
+        <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6 fill-current hover:text-slate-200" viewBox="0 0 24 24"><path d="M24 4.557c-.885.394-1.83.66-2.828.779 1.017-.611 1.798-1.574 2.165-2.723-.951.564-2.005.974-3.127 1.195C19.04 2.72 17.699 2 16.258 2c-2.79 0-5.055 2.264-5.055 5.055 0 .396.045.78.132 1.148-4.2-.21-7.934-2.222-10.428-5.282-.435.747-.684 1.618-.684 2.546 0 1.755.894 3.305 2.254 4.21-.83-.026-1.61-.254-2.292-.633v.064c0 2.45 1.743 4.492 4.056 4.957-.425.115-.872.177-1.335.177-.326 0-.642-.031-.95-.09.643 2.004 2.508 3.464 4.717 3.506-1.73 1.355-3.91 2.164-6.28 2.164-.408 0-.81-.023-1.206-.07 2.238 1.435 4.894 2.272 7.748 2.272 9.294 0 14.378-7.705 14.378-14.378 0-.22-.005-.438-.014-.655.987-.713 1.84-1.6 2.516-2.615Z"/></svg>
+      </a>
+      <!-- Instagram -->
+      <a href="#" aria-label="Instagram" class="focus:outline-none focus:ring-2 focus:ring-white rounded">
+        <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6 fill-current hover:text-slate-200" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 1.366.062 2.633.35 3.608 1.325.975.975 1.263 2.242 1.325 3.608.058 1.266.07 1.646.07 4.85s-.012 3.584-.07 4.85c-.062 1.366-.35 2.633-1.325 3.608-.975.975-2.242 1.263-3.608 1.325-1.266.058-1.646.07-4.85.07s-3.584-.012-4.85-.07c-1.366-.062-2.633-.35-3.608-1.325-.975-.975-1.263-2.242-1.325-3.608C2.175 15.747 2.163 15.367 2.163 12s.012-3.584.07-4.85c.062-1.366.35-2.633 1.325-3.608.975-.975 2.242-1.263 3.608-1.325C8.416 2.175 8.796 2.163 12 2.163Zm0 1.687c-3.16 0-3.532.012-4.776.07-1.063.05-1.64.23-2.02.384-.508.197-.87.433-1.253.816-.383.383-.619.745-.816 1.253-.154.38-.334.957-.384 2.02-.058 1.244-.07 1.616-.07 4.776s.012 3.532.07 4.776c.05 1.063.23 1.64.384 2.02.197.508.433.87.816 1.253.383.383.745.619 1.253.816.38.154.957.334 2.02.384 1.244.058 1.616.07 4.776.07s3.532-.012 4.776-.07c1.063-.05 1.64-.23 2.02-.384.508-.197.87-.433 1.253-.816.383-.383.619-.745.816-1.253.154-.38.334-.957.384-2.02.058-1.244.07-1.616.07-4.776s-.012-3.532-.07-4.776c-.05-1.063-.23-1.64-.384-2.02-.197-.508-.433-.87-.816-1.253-.383-.383-.745-.619-1.253-.816-.38-.154-.957-.334-2.02-.384-1.244-.058-1.616-.07-4.776-.07Zm0 3.891a5.946 5.946 0 1 1 0 11.892 5.946 5.946 0 0 1 0-11.892Zm0 9.8a3.854 3.854 0 1 0 0-7.708 3.854 3.854 0 0 0 0 7.708ZM18.406 5.594a1.44 1.44 0 1 1 0-2.88 1.44 1.44 0 0 1 0 2.88Z"/></svg>
+      </a>
+      <!-- YouTube -->
+      <a href="#" aria-label="YouTube" class="focus:outline-none focus:ring-2 focus:ring-white rounded">
+        <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6 fill-current hover:text-slate-200" viewBox="0 0 24 24"><path d="M23.498 6.186a2.974 2.974 0 0 0-2.09-2.106C19.505 3.5 12 3.5 12 3.5s-7.505 0-9.408.58a2.974 2.974 0 0 0-2.09 2.106A31.533 31.533 0 0 0 .5 12a31.533 31.533 0 0 0 .002 5.814 2.974 2.974 0 0 0 2.09 2.106C4.495 20.5 12 20.5 12 20.5s7.505 0 9.408-.58a2.974 2.974 0 0 0 2.09-2.106A31.533 31.533 0 0 0 23.5 12a31.533 31.533 0 0 0-.002-5.814ZM9.75 15.02v-6.04L15.5 12l-5.75 3.02Z"/></svg>
+      </a>
+      <!-- Discord -->
+      <a href="#" aria-label="Discord" class="focus:outline-none focus:ring-2 focus:ring-white rounded">
+        <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6 fill-current hover:text-slate-200" viewBox="0 0 24 24"><path d="M20.317 4.369a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.211.375-.444.864-.608 1.249-1.844-.276-3.68-.276-5.486 0-.163-.393-.405-.874-.617-1.249a.077.077 0 0 0-.079-.037c-1.6.308-3.281.82-4.884 1.515a.07.07 0 0 0-.032.027C2.43 9.045 1.771 13.58 2.076 18.057a.082.082 0 0 0 .031.056c2.052 1.507 4.041 2.422 5.992 3.029a.076.076 0 0 0 .084-.027c.461-.63.873-1.295 1.226-1.994a.076.076 0 0 0-.041-.103c-.652-.247-1.27-.549-1.861-.892a.076.076 0 0 1-.008-.125c.125-.094.25-.192.368-.291a.074.074 0 0 1 .077-.01c3.927 1.791 8.18 1.791 12.061 0a.074.074 0 0 1 .078.01c.118.099.243.197.367.291a.076.076 0 0 1-.007.125 12.298 12.298 0 0 1-1.862.892.076.076 0 0 0-.041.103c.36.698.772 1.363 1.226 1.994a.076.076 0 0 0 .084.027c1.95-.607 3.94-1.522 5.993-3.029a.077.077 0 0 0 .03-.056c.5-7.2-1.234-11.708-5.682-13.661a.061.061 0 0 0-.032-.028Z"/></svg>
+      </a>
+    </div>
+  </div>
+
+  <!-- Bottom Row -->
+  <div class="mt-8 text-center text-sm text-slate-200">
+    <p>&copy; 2025 MyUniversity. All rights reserved.</p>
+  </div>
+</footer>
+
+  <!-- APPLY NOW MODAL -->
+<!-- APPLY NOW MODAL -->
+<div id="applyModal" class="fixed inset-0 bg-black bg-opacity-50 backdrop-blur-sm flex items-center justify-center hidden z-50">
+  <div class="bg-white rounded-2xl shadow-2xl w-full max-w-2xl max-h-[90vh] overflow-y-auto p-6 sm:p-8 relative">
+    <!-- Close Button -->
+    <button id="closeModal" class="absolute top-4 right-4 text-slate-500 hover:text-slate-800 text-3xl leading-none">&times;</button>
+
+    <h2 class="text-2xl sm:text-3xl font-bold text-center text-indigo-700 mb-6">Application Form</h2>
+    
+    <form class="space-y-4">
+      <!-- First & Last Name -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+        <input type="text" placeholder="First Name" class="w-full border rounded-lg p-3 focus:ring-2 focus:ring-indigo-500 outline-none" required>
+        <input type="text" placeholder="Last Name" class="w-full border rounded-lg p-3 focus:ring-2 focus:ring-indigo-500 outline-none" required>
+      </div>
+      
+      <!-- Age -->
+      <input type="number" placeholder="Age" min=0 class="w-full border rounded-lg p-3 focus:ring-2 focus:ring-indigo-500 outline-none" required>
+      
+      <!-- Sex -->
+      <div class="flex flex-col sm:flex-row sm:space-x-6 space-y-2 sm:space-y-0">
+        <label class="flex items-center"><input type="radio" name="sex" value="male" class="mr-2"> Male</label>
+        <label class="flex items-center"><input type="radio" name="sex" value="female" class="mr-2"> Female</label>
+        <label class="flex items-center"><input type="radio" name="sex" value="other" class="mr-2"> Other</label>
+      </div>
+      
+      <!-- Country Dropdown -->
+      <select class="w-full border rounded-lg p-3 focus:ring-2 focus:ring-indigo-500 outline-none" required>
+        <option value="">Select Country</option>
+        <option>India</option>
+        <option>USA</option>
+        <option>UK</option>
+        <option>Canada</option>
+      </select>
+      
+      <!-- Phone with Country Code -->
+      <div class="flex">
+        <select class="border rounded-l-lg p-3 focus:ring-2 focus:ring-indigo-500 outline-none">
+          <option>+91</option>
+          <option>+1</option>
+          <option>+44</option>
+          <option>+61</option>
+        </select>
+        <input type="tel" placeholder="Phone Number" class="w-full border-t border-b border-r rounded-r-lg p-3 focus:ring-2 focus:ring-indigo-500 outline-none" required>
+      </div>
+
+      <!-- Email -->
+      <input type="email" placeholder="Email Address" class="w-full border rounded-lg p-3 focus:ring-2 focus:ring-indigo-500 outline-none" required>
+      
+      <!-- Course Selection -->
+      <select class="w-full border rounded-lg p-3 focus:ring-2 focus:ring-indigo-500 outline-none" required>
+        <option value="">Select Course</option>
+        <option>Computer Science</option>
+        <option>Business Administration</option>
+        <option>Engineering</option>
+        <option>Arts & Humanities</option>
+      </select>
+
+      <!-- Submit Button -->
+      <div class="pt-4">
+        <button type="submit" class="w-full py-3 bg-indigo-600 text-white rounded-lg shadow hover:bg-indigo-700 focus:ring-2 focus:ring-indigo-500">Submit Application</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+
+
+
+  <!-- Minimal JS for Hamburger -->
+  <script>
+      const btn = document.getElementById('menu-btn');
+  const menu = document.getElementById('mobile-menu');
+
+  btn.addEventListener('click', () => {
+    const expanded = btn.getAttribute('aria-expanded') === 'true';
+    btn.setAttribute('aria-expanded', String(!expanded));
+    menu.classList.toggle('hidden');
+  });
+    // Modal functionality
+const modal = document.getElementById('applyModal');
+const applyBtn = document.getElementById('applyBtn');
+const applyBtnMobile = document.getElementById('applyBtnMobile');
+const closeModal = document.getElementById('closeModal');
+
+[applyBtn, applyBtnMobile].forEach(btn => {
+  btn.addEventListener('click', () => {
+    modal.classList.remove('hidden');
+  });
+});
+
+closeModal.addEventListener('click', () => {
+  modal.classList.add('hidden');
+});
+
+window.addEventListener('click', (e) => {
+  if (e.target === modal) {
+    modal.classList.add('hidden');
+  }
+});
+
+  </script>
+  
+</body>
+
+</html>
